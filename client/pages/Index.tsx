@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Sparkles, WashingMachine, Iron, Home, Check, ArrowRight } from "lucide-react";
+import { Sparkles, WashingMachine, Shirt, Home, Check, ArrowRight } from "lucide-react";
 
 export default function Index() {
   useEffect(() => {
@@ -22,7 +22,7 @@ export default function Index() {
       desc: "Wash, dry, and fold with care. Fast turnaround.",
     },
     {
-      icon: <Iron className="h-6 w-6 text-primary" />, 
+      icon: <Shirt className="h-6 w-6 text-primary" />, 
       title: "Ironing",
       desc: "Crisp, wrinkle-free clothes delivered to you.",
     },
