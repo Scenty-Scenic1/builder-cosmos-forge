@@ -1,62 +1,165 @@
-import { DemoResponse } from "@shared/api";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import { Sparkles, WashingMachine, Iron, Home, Check, ArrowRight } from "lucide-react";
 
 export default function Index() {
-  const [exampleFromServer, setExampleFromServer] = useState("");
-  // Fetch users on component mount
   useEffect(() => {
-    fetchDemo();
+    document.title = "Aggies Cleaning and Laundry | Spotless homes. Fresh laundry.";
+    const meta = document.querySelector('meta[name="description"]');
+    if (meta) meta.setAttribute("content", "Professional domestic cleaning, laundry and ironing services. Local, reliable, and friendly.");
   }, []);
 
-  // Example of how to fetch data from the server (if needed)
-  const fetchDemo = async () => {
-    try {
-      const response = await fetch("/api/demo");
-      const data = (await response.json()) as DemoResponse;
-      setExampleFromServer(data.message);
-    } catch (error) {
-      console.error("Error fetching hello:", error);
-    }
-  };
+  const services = [
+    {
+      icon: <Sparkles className="h-6 w-6 text-primary" />, 
+      title: "Domestic Cleaning",
+      desc: "Regular or one-off cleans to keep your home sparkling.",
+    },
+    {
+      icon: <WashingMachine className="h-6 w-6 text-primary" />, 
+      title: "Laundry Service",
+      desc: "Wash, dry, and fold with care. Fast turnaround.",
+    },
+    {
+      icon: <Iron className="h-6 w-6 text-primary" />, 
+      title: "Ironing",
+      desc: "Crisp, wrinkle-free clothes delivered to you.",
+    },
+    {
+      icon: <Home className="h-6 w-6 text-primary" />, 
+      title: "Move-in/Out",
+      desc: "Deep cleaning for a fresh start or a perfect handover.",
+    },
+  ];
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
-      <div className="text-center">
-        {/* TODO: FUSION_GENERATION_APP_PLACEHOLDER replace everything here with the actual app! */}
-        <h1 className="text-2xl font-semibold text-slate-800 flex items-center justify-center gap-3">
-          <svg
-            className="animate-spin h-8 w-8 text-slate-400"
-            viewBox="0 0 50 50"
-          >
-            <circle
-              className="opacity-30"
-              cx="25"
-              cy="25"
-              r="20"
-              stroke="currentColor"
-              strokeWidth="5"
-              fill="none"
-            />
-            <circle
-              className="text-slate-600"
-              cx="25"
-              cy="25"
-              r="20"
-              stroke="currentColor"
-              strokeWidth="5"
-              fill="none"
-              strokeDasharray="100"
-              strokeDashoffset="75"
-            />
-          </svg>
-          Generating your app...
-        </h1>
-        <p className="mt-4 text-slate-600 max-w-md">
-          Watch the chat on the left for updates that might need your attention
-          to finish generating
-        </p>
-        <p className="mt-4 hidden max-w-md">{exampleFromServer}</p>
-      </div>
-    </div>
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-white">
+        <div className="absolute -left-16 -top-10 h-60 w-60 rounded-full bg-primary/10 blur-3xl" />
+        <div className="absolute -right-20 top-40 h-72 w-72 rounded-full bg-secondary/10 blur-3xl" />
+        <div className="container grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full border bg-white px-3 py-1 text-xs text-muted-foreground">
+              <span className="inline-flex h-2 w-2 rounded-full bg-secondary" />
+              Trusted local cleaners
+            </div>
+            <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+              Spotless homes. <span className="text-primary">Fresh laundry</span>. Every time.
+            </h1>
+            <p className="mt-4 max-w-xl text-muted-foreground">
+              Aggies Cleaning and Laundry provides reliable, professional cleaning, laundry and ironing services for busy households and local businesses.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Button asChild size="lg">
+                <Link to="/contact" className="inline-flex items-center gap-2">
+                  Get a Free Quote
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </Button>
+              <Button asChild variant="outline" size="lg">
+                <Link to="/services">View Services</Link>
+              </Button>
+            </div>
+            <ul className="mt-6 grid grid-cols-2 gap-3 text-sm text-muted-foreground sm:flex sm:flex-wrap">
+              {[
+                "Fully insured",
+                "Vetted staff",
+                "Eco-friendly options",
+                "Flexible scheduling",
+              ].map((item) => (
+                <li key={item} className="inline-flex items-center gap-2">
+                  <Check className="h-4 w-4 text-secondary" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1600&auto=format&fit=crop"
+                alt="Professional cleaner wiping a kitchen counter"
+                className="h-full w-full object-cover"
+                loading="eager"
+                width={1600}
+                height={1200}
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-secondary/10" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="bg-slate-50 py-16 md:py-24">
+        <div className="container">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Our Services</h2>
+            <p className="mt-3 text-muted-foreground">
+              Tailored cleaning and laundry solutions to fit your life.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {services.map((s) => (
+              <div key={s.title} className="group rounded-xl border bg-white p-6 shadow-sm transition hover:shadow-md">
+                <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+                  {s.icon}
+                </div>
+                <h3 className="text-lg font-semibold">{s.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
+                <Link to="/contact" className="mt-4 inline-flex items-center text-sm font-medium text-primary">
+                  Get a quote
+                  <ArrowRight className="ml-1 h-4 w-4" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Image strip */}
+      <section className="py-8">
+        <div className="container">
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+            {[
+              "https://images.unsplash.com/photo-1598514982921-1f8b6f1d2859?q=80&w=800&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?q=80&w=800&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1581578017429-35f6f744910e?q=80&w=800&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1596704017255-0ad973a86854?q=80&w=800&auto=format&fit=crop",
+            ].map((src, i) => (
+              <img
+                key={src}
+                src={src}
+                alt={i % 2 === 0 ? "Laundry neatly folded" : "Cleaner at work"}
+                className="h-40 w-full rounded-lg object-cover md:h-48"
+                loading="lazy"
+                width={800}
+                height={600}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-primary to-secondary py-16 text-white md:py-20">
+        <div className="container grid items-center gap-10 md:grid-cols-2">
+          <div>
+            <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">Ready for a spotless home?</h3>
+            <p className="mt-3 text-white/90">Book a trusted Aggies professional today and enjoy more free time.</p>
+          </div>
+          <div className="flex items-center gap-3 md:justify-end">
+            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
+              <Link to="/contact">Book Now</Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="border-white/70 text-white hover:bg-white/10">
+              <Link to="/services">See Services</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
