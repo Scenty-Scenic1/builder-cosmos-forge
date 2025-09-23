@@ -48,15 +48,20 @@ export default function Index() {
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
               Spotless homes. <span className="text-primary">Fresh laundry</span>. Every time.
             </h1>
-            <p className="mt-4 max-w-xl text-muted-foreground">
-              Aggies Cleaning and Laundry provides reliable, professional cleaning, laundry and ironing services for busy households and local businesses.
-            </p>
+            <div className="mt-4 max-w-xl text-black">
+              <p>
+                Aggies Cleaning and Laundry provides reliable, professional cleaning, laundry and ironing services for busy households and local businesses.
+              </p>
+              <p className="mt-3">
+                Our dedicated team ensures your space is immaculate and refreshed. Experience the Aggies difference today!
+              </p>
+            </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg">
-                <Link to="/contact" className="inline-flex items-center gap-2">
+                <a href="https://bb71d3bf2b474a08be963332d6db410f-a77d6147b89a4639942ad1fa9.fly.dev/contact" className="inline-flex items-center gap-2">
                   Get a Free Quote
                   <ArrowRight className="h-4 w-4" />
-                </Link>
+                </a>
               </Button>
               <Button asChild variant="outline" size="lg">
                 <Link to="/services">View Services</Link>
