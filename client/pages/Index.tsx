@@ -41,6 +41,16 @@ export default function Index() {
         <div className="absolute -right-20 top-40 h-72 w-72 rounded-full bg-secondary/10 blur-3xl" />
         <div className="container grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
           <div>
+            <div className="flex justify-center md:justify-start">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F29862585364b4a13ae75e8e08e883167?format=webp&width=800"
+                alt="Aggies Cleaning & Laundry logo"
+                className="mb-4 h-28 w-auto md:h-40 lg:h-48 object-contain"
+                width={192}
+                height={192}
+                loading="eager"
+              />
+            </div>
             <div className="inline-flex items-center gap-2 rounded-full border bg-white px-3 py-1 text-xs text-muted-foreground">
               <span className="inline-flex h-2 w-2 rounded-full bg-secondary" />
               Trusted local cleaners
