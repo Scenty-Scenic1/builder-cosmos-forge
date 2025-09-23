@@ -75,7 +75,7 @@ export default function About() {
           <article className="rounded-2xl border bg-white p-4 shadow-sm">
             <div className="overflow-hidden rounded-lg">
               <img
-                src="https://images.unsplash.com/photo-1581578017429-35f6f744910e?q=80&w=1200&auto=format&fit=crop"
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F93cead626b3f446aa4648385d82d7002?format=webp&width=1200"
                 alt="Fresh folded towels"
                 className="h-48 w-full object-cover"
                 loading="lazy"
