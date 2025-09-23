@@ -9,7 +9,7 @@ export default function Placeholder({ title, description }: { title: string; des
         <p className="mt-4 text-muted-foreground">{description}</p>
         <div className="mt-8 flex items-center justify-center gap-3">
           <Button asChild>
-            <Link to="/contact">Get a Free Quote</Link>
+            <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
           </Button>
           <Button asChild variant="outline">
             <Link to="/">Back to Home</Link>
