@@ -101,7 +101,7 @@ export default function About() {
           <article className="rounded-2xl border bg-white p-4 shadow-sm">
             <div className="overflow-hidden rounded-lg">
               <img
-                src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1200&auto=format&fit=crop"
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F7fccebe2b15d405187975ed759b961c5?format=webp&width=800"
                 alt="Steam iron on ironing board"
                 className="h-48 w-full object-cover"
                 loading="lazy"
