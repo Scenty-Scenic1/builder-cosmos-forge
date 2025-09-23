@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X, Sparkles } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navItems = [
@@ -17,9 +17,14 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60">
       <div className="container flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary">
-            <Sparkles className="h-5 w-5" />
-          </div>
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F7e079859d8df48cb93de6792c89498b7?format=webp&width=800"
+            alt="Aggies Cleaning & Laundry logo"
+            className="h-9 w-9 rounded-lg object-contain"
+            width={36}
+            height={36}
+            loading="eager"
+          />
           <div className="flex flex-col leading-tight">
             <span className="font-extrabold tracking-tight">Aggies</span>
             <span className="text-xs text-muted-foreground -mt-1">Cleaning & Laundry</span>
