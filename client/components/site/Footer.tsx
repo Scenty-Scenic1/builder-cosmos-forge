@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -38,7 +38,14 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <MessageCircle className="h-5 w-5" />
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F1a559633eb18416a9f87c876c4d2bdb6?format=webp&width=800"
+                alt="WhatsApp"
+                className="h-5 w-5 object-contain"
+                width={20}
+                height={20}
+                loading="lazy"
+              />
             </a>
             <a
               aria-label="Email"
