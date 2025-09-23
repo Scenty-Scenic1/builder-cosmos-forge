@@ -79,14 +79,20 @@ export default function Index() {
           <div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5">
               <img
-                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1600&auto=format&fit=crop"
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fed6daed78c9242529c7b2d429f74bb0e"
                 alt="Professional cleaner wiping a kitchen counter"
                 className="h-full w-full object-cover"
                 loading="eager"
                 width={1600}
                 height={1200}
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-secondary/10" />
+              <div
+                className="pointer-events-none absolute inset-0"
+                style={{
+                  backgroundImage:
+                    "linear-gradient(to right top, rgba(11, 89, 213, 0.1), rgba(0, 0, 0, 0), rgba(53, 141, 100, 0.1))",
+                }}
+              />
             </div>
           </div>
         </div>
