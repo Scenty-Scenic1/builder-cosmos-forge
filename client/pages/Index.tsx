@@ -41,11 +41,12 @@ export default function Index() {
         <div className="absolute -right-20 top-40 h-72 w-72 rounded-full bg-secondary/10 blur-3xl" />
         <div className="container grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
           <div>
-            <div className="flex justify-center md:justify-start">
+            <div className="relative flex justify-center md:justify-start">
+              <div className="absolute -z-10 h-56 w-56 md:h-72 md:w-72 rounded-full bg-primary/20 blur-3xl animate-glow-soft" />
               <img
                 src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F29862585364b4a13ae75e8e08e883167?format=webp&width=800"
                 alt="Aggies Cleaning & Laundry logo"
-                className="mb-4 h-28 w-auto md:h-40 lg:h-48 object-contain"
+                className="mb-4 h-28 w-auto md:h-40 lg:h-48 object-contain drop-shadow-xl animate-float-slow"
                 width={192}
                 height={192}
                 loading="eager"
