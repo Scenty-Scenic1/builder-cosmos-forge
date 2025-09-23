@@ -29,7 +29,7 @@ export default function About() {
           About Aggies Cleaning and Laundry
         </h1>
         <div className="mt-6 text-center md:text-left">
-          <div className="text-6xl font-extrabold text-primary">5</div>
+          <div className="text-6xl font-extrabold text-primary">5+</div>
           <p className="mt-2 text-lg">Years of Excellence in Cleaning</p>
         </div>
         <p className="mt-6 text-lg leading-relaxed text-black">
