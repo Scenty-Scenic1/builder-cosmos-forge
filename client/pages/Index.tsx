@@ -58,7 +58,7 @@ export default function Index() {
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg">
-                <a href="https://bb71d3bf2b474a08be963332d6db410f-a77d6147b89a4639942ad1fa9.fly.dev/contact" className="inline-flex items-center gap-2">
+                <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
                   Get a Free Quote
                   <ArrowRight className="h-4 w-4" />
                 </a>
@@ -120,10 +120,10 @@ export default function Index() {
                 </div>
                 <h3 className="text-lg font-semibold">{s.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
-                <Link to="/contact" className="mt-4 inline-flex items-center text-sm font-medium text-primary">
+                <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center text-sm font-medium text-primary">
                   Get a quote
                   <ArrowRight className="ml-1 h-4 w-4" />
-                </Link>
+                </a>
               </div>
             ))}
           </div>
@@ -163,7 +163,7 @@ export default function Index() {
           </div>
           <div className="flex items-center gap-3 md:justify-end">
             <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-              <Link to="/contact">Book Now</Link>
+              <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Book Now</a>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-white/70 text-white hover:bg-white/10">
               <Link to="/services">See Services</Link>
