@@ -130,10 +130,10 @@ export default function Index() {
         <div className="container">
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
             {[
-              "https://images.unsplash.com/photo-1598514982921-1f8b6f1d2859?q=80&w=800&auto=format&fit=crop",
-              "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?q=80&w=800&auto=format&fit=crop",
-              "https://images.unsplash.com/photo-1581578017429-35f6f744910e?q=80&w=800&auto=format&fit=crop",
-              "https://images.unsplash.com/photo-1596704017255-0ad973a86854?q=80&w=800&auto=format&fit=crop",
+              "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F232dd86a5f24459b8b59bac49bd201d7?format=webp",
+              "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F4db0b8a76f4a4ef2b65927a511f2ee2a?format=webp",
+              "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F487f1a5197b94102b4297b476929f2c5?format=webp",
+              "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fd6fbc702b793445cabbdb117788c7eea",
             ].map((src, i) => (
               <img
                 key={src}
