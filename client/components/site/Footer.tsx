@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Facebook, Instagram, Twitter } from "lucide-react";
+import { Mail, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -23,17 +23,30 @@ export default function Footer() {
         <div>
           <h4 className="text-sm font-semibold">Contact</h4>
           <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
-            <li><a href="tel:+1234567890" className="hover:text-primary">+1 (234) 567-890</a></li>
-            <li><a href="mailto:hello@aggiescleaning.com" className="hover:text-primary">hello@aggiescleaning.com</a></li>
-            <li>123 Clean Street, Fresh Town</li>
+            <li><a href="tel:+27645776120" className="hover:text-primary">+27 64 577 6120</a></li>
+            <li><a href="mailto:agnesmataruse@yahoo.com" className="hover:text-primary">agnesmataruse@yahoo.com</a></li>
+            <li>Mulbarton, Johannesburg South</li>
           </ul>
         </div>
         <div>
-          <h4 className="text-sm font-semibold">Follow</h4>
+          <h4 className="text-sm font-semibold">Connect</h4>
           <div className="mt-3 flex gap-3 text-muted-foreground">
-            <a aria-label="Facebook" className="hover:text-primary" href="#"><Facebook className="h-5 w-5" /></a>
-            <a aria-label="Instagram" className="hover:text-primary" href="#"><Instagram className="h-5 w-5" /></a>
-            <a aria-label="Twitter" className="hover:text-primary" href="#"><Twitter className="h-5 w-5" /></a>
+            <a
+              aria-label="WhatsApp"
+              className="hover:text-primary"
+              href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MessageCircle className="h-5 w-5" />
+            </a>
+            <a
+              aria-label="Email"
+              className="hover:text-primary"
+              href="mailto:agnesmataruse@yahoo.com?subject=Service%20Enquiry"
+            >
+              <Mail className="h-5 w-5" />
+            </a>
           </div>
         </div>
       </div>
