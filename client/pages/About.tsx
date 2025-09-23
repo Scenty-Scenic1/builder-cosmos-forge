@@ -12,6 +12,17 @@ export default function About() {
 
   return (
     <div className="bg-white">
+      {/* Centered logo */}
+      <section className="container flex justify-center py-8 md:py-10">
+        <img
+          src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F29862585364b4a13ae75e8e08e883167?format=webp&width=800"
+          alt="Aggies Cleaning & Laundry logo"
+          className="h-24 w-24 md:h-32 md:w-32 object-contain"
+          width={128}
+          height={128}
+          loading="eager"
+        />
+      </section>
       {/* Hero */}
       <section className="container max-w-4xl py-12 md:py-16">
         <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl md:text-5xl">
