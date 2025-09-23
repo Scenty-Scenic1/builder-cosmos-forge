@@ -162,7 +162,7 @@ export default function About() {
             width={1200}
             height={900}
           />
-          <figcaption className="p-6 text-center text-3xl md:text-4xl font-semibold text-muted-foreground leading-snug">
+          <figcaption className="p-6 text-center text-xl md:text-2xl font-bold text-black leading-snug">
             Our dedicated team of professionals ready to provide excellent service.
           </figcaption>
         </figure>
