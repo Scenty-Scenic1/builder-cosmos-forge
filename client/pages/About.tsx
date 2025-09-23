@@ -151,6 +151,23 @@ export default function About() {
         </div>
       </section>
 
+      {/* Team photo */}
+      <section className="container py-8 md:py-12">
+        <figure className="overflow-hidden rounded-2xl border bg-white shadow-sm">
+          <img
+            src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc95bbc4101d34f9fa1910f3461e83a72?format=webp&width=1200"
+            alt="Aggies Cleaning and Laundry team"
+            className="h-auto w-full object-cover"
+            loading="lazy"
+            width={1200}
+            height={900}
+          />
+          <figcaption className="p-4 text-center text-sm text-muted-foreground">
+            Our dedicated team of professionals ready to provide excellent service.
+          </figcaption>
+        </figure>
+      </section>
+
       {/* Testimonials */}
       <section className="container py-12 md:py-16">
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
