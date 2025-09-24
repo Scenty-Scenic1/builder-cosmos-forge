@@ -11,7 +11,7 @@ export default function Contact() {
     if (meta)
       meta.setAttribute(
         "content",
-        "We’re here to help with all your cleaning and laundry needs. Contact Aggies Cleaning and Laundry at +27 64 577 6120 or email agnesmataruse@yahoo.com. Mulbarton, Johannesburg South."
+        "We’re here to help with all your cleaning and laundry needs. Contact Aggies Cleaning and Laundry at +27 64 577 6120 or email agnesmataruse@yahoo.com. Mulbarton, Johannesburg South.",
       );
   }, []);
 
@@ -52,7 +52,9 @@ export default function Contact() {
   return (
     <section className="container grid gap-10 py-16 md:grid-cols-2 md:py-24">
       <div>
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Reach Out Today!</h1>
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          Reach Out Today!
+        </h1>
         <p className="mt-3 text-black">
           We’re here to help with all your cleaning and laundry needs. Contact
           Aggies Cleaning and Laundry at <strong>+27 64 577 6120</strong> or
@@ -116,7 +118,7 @@ export default function Contact() {
             <Button asChild variant="outline">
               <a
                 href={`${WA_BASE}?text=${encodeURIComponent(
-                  "Hi Aggies, I'd like a cleaning quote."
+                  "Hi Aggies, I'd like a cleaning quote.",
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -133,11 +135,11 @@ export default function Contact() {
           <h2 className="text-lg font-semibold">Contact Details</h2>
           <ul className="mt-4 space-y-2 text-sm text-black">
             <li>
-              <strong className="text-foreground">Phone:</strong> +27 64 577 6120
+              <strong className="text-foreground">Phone:</strong> +27 64 577
+              6120
             </li>
             <li>
-              <strong className="text-foreground">Email:</strong>
-              {" "}
+              <strong className="text-foreground">Email:</strong>{" "}
               agnesmataruse@yahoo.com
             </li>
             <li>
