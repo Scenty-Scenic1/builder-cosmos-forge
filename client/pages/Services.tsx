@@ -78,7 +78,7 @@ export default function Services() {
           <article className="rounded-2xl border bg-white p-4 shadow-sm">
             <div className="overflow-hidden rounded-lg">
               <img
-                src="https://images.unsplash.com/photo-1512303293643-6f7c2d07a6ec?q=80&w=1200&auto=format&fit=crop"
+                src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc6b5cfbba14c400796fc4fc3b0d83dc5"
                 alt="Pickup and delivery van"
                 className="h-48 w-full object-cover"
                 loading="lazy"
@@ -113,9 +113,9 @@ export default function Services() {
             <article className="rounded-xl border bg-white p-6 shadow-sm">
               <div className="overflow-hidden rounded-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1598214886806-c87b84b7078a?q=80&w=1200&auto=format&fit=crop"
+                  src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc9bbaf1b8991490280cd03cdfbe650a0"
                   alt="Domestic cleaning in living room"
-                  className="h-40 w-full object-cover md:h-48"
+                  className="h-[403px] w-full object-cover"
                   loading="lazy"
                   width={1200}
                   height={800}
@@ -134,7 +134,7 @@ export default function Services() {
             <article className="rounded-xl border bg-white p-6 shadow-sm">
               <div className="overflow-hidden rounded-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1581579188871-6c8b6bbc1940?q=80&w=1200&auto=format&fit=crop"
+                  src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F1f6bda75c24d447d9d8a8c1c54d95e35"
                   alt="Deep cleaning kitchen surfaces"
                   className="h-40 w-full object-cover md:h-48"
                   loading="lazy"
@@ -155,9 +155,9 @@ export default function Services() {
             <article className="rounded-xl border bg-white p-6 shadow-sm">
               <div className="overflow-hidden rounded-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1505692794403-34d4982fbf50?q=80&w=1200&auto=format&fit=crop"
+                  src="https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Ff4dbecb19438456d9bc8bef30791517c"
                   alt="Move-in move-out cleaning in empty room"
-                  className="h-40 w-full object-cover md:h-48"
+                  className="h-[242px] w-full object-cover"
                   loading="lazy"
                   width={1200}
                   height={800}
