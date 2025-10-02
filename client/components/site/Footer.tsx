@@ -4,13 +4,7 @@ import { Mail } from "lucide-react";
 export default function Footer() {
   return (
     <footer className="border-t bg-white">
-      <div className="container grid gap-8 py-10 md:grid-cols-2 lg:grid-cols-5">
-        <div>
-          <h3 className="text-lg font-semibold text-black">Aggies Cleaning and Laundry</h3>
-          <p className="mt-3 text-sm text-black">
-            Professional domestic cleaning, laundry and ironing services. Reliable, friendly and local.
-          </p>
-        </div>
+      <div className="container grid gap-8 py-10 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <h4 className="text-sm font-semibold text-black">Quick Links</h4>
           <ul className="mt-3 space-y-2 text-sm">
@@ -26,6 +20,13 @@ export default function Footer() {
             <li><a href="tel:+27645776120" className="text-black hover:text-primary">+27 64 577 6120</a></li>
             <li><a href="mailto:agnesmataruse@yahoo.com" className="text-black hover:text-primary">agnesmataruse@yahoo.com</a></li>
             <li>Mulbarton, Johannesburg South</li>
+          </ul>
+        </div>
+        <div>
+          <h4 className="text-sm font-semibold text-black">Legal</h4>
+          <ul className="mt-3 space-y-2 text-sm">
+            <li><Link className="text-black hover:text-primary" to="/privacy">Privacy Policy</Link></li>
+            <li><Link className="text-black hover:text-primary" to="/terms">Terms &amp; Conditions</Link></li>
           </ul>
         </div>
         <div>
@@ -55,13 +56,6 @@ export default function Footer() {
               <Mail className="h-5 w-5" />
             </a>
           </div>
-        </div>
-        <div>
-          <h4 className="text-sm font-semibold text-black">Legal</h4>
-          <ul className="mt-3 space-y-2 text-sm">
-            <li><Link className="text-black hover:text-primary" to="/privacy">Privacy Policy</Link></li>
-            <li><Link className="text-black hover:text-primary" to="/terms">Terms &amp; Conditions</Link></li>
-          </ul>
         </div>
       </div>
       <div className="border-t py-4 text-center text-xs text-black">
