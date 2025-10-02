@@ -44,7 +44,9 @@ export default function Laundry() {
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Laundry Services</h1>
           <div className="mt-3 text-muted-foreground">
             <p>Fast, reliable, and handled with care—let us do the laundry.</p>
-            <p>Services Rates: <strong>R50 / kg</strong></p>
+            <p>Services Rates:</p>
+            <p><strong>Wash &amp; Dry: R45 / kg</strong></p>
+            <p><strong>Wash, Dry &amp; Iron: R50 / kg</strong></p>
           </div>
         </div>
 
