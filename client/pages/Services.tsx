@@ -111,7 +111,17 @@ export default function Services() {
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <article className="rounded-xl border bg-white p-6 shadow-sm">
-              <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+              <div className="overflow-hidden rounded-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1598214886806-c87b84b7078a?q=80&w=1200&auto=format&fit=crop"
+                  alt="Domestic cleaning in living room"
+                  className="h-40 w-full object-cover md:h-48"
+                  loading="lazy"
+                  width={1200}
+                  height={800}
+                />
+              </div>
+              <div className="mt-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
                 <Sparkles className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold">Domestic Cleaning</h3>
@@ -122,7 +132,17 @@ export default function Services() {
               </div>
             </article>
             <article className="rounded-xl border bg-white p-6 shadow-sm">
-              <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+              <div className="overflow-hidden rounded-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1581579188871-6c8b6bbc1940?q=80&w=1200&auto=format&fit=crop"
+                  alt="Deep cleaning kitchen surfaces"
+                  className="h-40 w-full object-cover md:h-48"
+                  loading="lazy"
+                  width={1200}
+                  height={800}
+                />
+              </div>
+              <div className="mt-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
                 <Sparkles className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold">Deep Clean</h3>
@@ -133,7 +153,17 @@ export default function Services() {
               </div>
             </article>
             <article className="rounded-xl border bg-white p-6 shadow-sm">
-              <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+              <div className="overflow-hidden rounded-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1505692794403-34d4982fbf50?q=80&w=1200&auto=format&fit=crop"
+                  alt="Move-in move-out cleaning in empty room"
+                  className="h-40 w-full object-cover md:h-48"
+                  loading="lazy"
+                  width={1200}
+                  height={800}
+                />
+              </div>
+              <div className="mt-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
                 <Home className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold">Move-in/Out</h3>
