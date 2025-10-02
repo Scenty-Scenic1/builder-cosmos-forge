@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Broom, Home, Building2 } from "lucide-react";
+import { ArrowRight, Sparkles, Home, Building2 } from "lucide-react";
 
 const WA_URL =
   "https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote";
@@ -20,7 +20,7 @@ export default function Cleaning() {
     {
       title: "Deep Cleaning",
       desc: "Intensive top-to-bottom clean for kitchens, bathrooms, and more.",
-      icon: <Broom className="h-5 w-5 text-primary" />,
+      icon: <Sparkles className="h-5 w-5 text-primary" />,
       img: "https://images.unsplash.com/photo-1581578017421-9a189a040ae2?q=80&w=1200&auto=format&fit=crop",
     },
     {
