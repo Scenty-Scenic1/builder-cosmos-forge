@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, Sparkles, Broom, Home, Building2, WashingMachine, Shirt, Truck } from "lucide-react";
+import { ArrowRight, Sparkles, Home, Building2, WashingMachine, Shirt, Truck } from "lucide-react";
 
 const WA_URL =
   "https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20to%20learn%20more%20about%20your%20services";
@@ -123,7 +123,7 @@ export default function Services() {
             </article>
             <article className="rounded-xl border bg-white p-6 shadow-sm">
               <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
-                <Broom className="h-5 w-5 text-primary" />
+                <Sparkles className="h-5 w-5 text-primary" />
               </div>
               <h3 className="text-lg font-semibold">Deep Clean</h3>
               <p className="mt-2 text-sm text-muted-foreground">Top-to-bottom intensive clean for kitchens, bathrooms, and more.</p>
