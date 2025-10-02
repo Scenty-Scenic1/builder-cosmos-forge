@@ -42,7 +42,10 @@ export default function Laundry() {
       <section className="container py-12 md:py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Laundry Services</h1>
-          <p className="mt-3 text-muted-foreground">Fast, reliable, and handled with care—let us do the laundry.</p>
+          <div className="mt-3 text-muted-foreground">
+            <p>Fast, reliable, and handled with care—let us do the laundry.</p>
+            <p>Services Rates: <strong>R50 / kg</strong></p>
+          </div>
         </div>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
