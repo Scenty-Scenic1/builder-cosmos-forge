@@ -177,7 +177,7 @@ export default function Index() {
               <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Book Now</a>
             </Button>
             <Button asChild variant="outline" size="lg" className="border-white/70 text-white hover:bg-white/10">
-              <Link to="/services">See Services</Link>
+              <Link to="/services"><span style={{ color: "rgb(74, 74, 74)" }}>See Services</span></Link>
             </Button>
           </div>
         </div>
