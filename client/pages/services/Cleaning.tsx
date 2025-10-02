@@ -15,25 +15,25 @@ export default function Cleaning() {
       title: "Regular Domestic Cleaning",
       desc: "Weekly or fortnightly cleans to keep your home immaculate.",
       icon: <Sparkles className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc9bbaf1b8991490280cd03cdfbe650a0",
     },
     {
       title: "Deep Cleaning",
       desc: "Intensive top-to-bottom clean for kitchens, bathrooms, and more.",
       icon: <Sparkles className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1581578017421-9a189a040ae2?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F1f6bda75c24d447d9d8a8c1c54d95e35?format=webp",
     },
     {
       title: "Move-in/Move-out Cleaning",
       desc: "Detailed clean to prepare or hand over a property in pristine condition.",
       icon: <Home className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1584622781564-1a691a2a1f7d?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Ff4dbecb19438456d9bc8bef30791517c?format=webp",
     },
     {
       title: "Office & Commercial Cleaning",
       desc: "Reliable cleaning for offices, shops, and small businesses.",
       icon: <Building2 className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc72a4eb3243542e6948ad85b469ebd61?format=webp",
     },
   ];
 
