@@ -4,7 +4,7 @@ import { Mail } from "lucide-react";
 export default function Footer() {
   return (
     <footer className="border-t bg-white">
-      <div className="container grid gap-8 py-10 md:grid-cols-2 lg:grid-cols-4">
+      <div className="container grid gap-8 py-10 md:grid-cols-2 lg:grid-cols-5">
         <div>
           <h3 className="text-lg font-semibold text-black">Aggies Cleaning and Laundry</h3>
           <p className="mt-3 text-sm text-black">
@@ -55,6 +55,13 @@ export default function Footer() {
               <Mail className="h-5 w-5" />
             </a>
           </div>
+        </div>
+        <div>
+          <h4 className="text-sm font-semibold text-black">Legal</h4>
+          <ul className="mt-3 space-y-2 text-sm">
+            <li><Link className="text-black hover:text-primary" to="/privacy">Privacy Policy</Link></li>
+            <li><Link className="text-black hover:text-primary" to="/terms">Terms &amp; Conditions</Link></li>
+          </ul>
         </div>
       </div>
       <div className="border-t py-4 text-center text-xs text-black">
