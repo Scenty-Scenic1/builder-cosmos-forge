@@ -1,33 +1,45 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Sparkles, WashingMachine, Shirt, Home, Check, ArrowRight } from "lucide-react";
+import {
+  Sparkles,
+  WashingMachine,
+  Shirt,
+  Home,
+  Check,
+  ArrowRight,
+} from "lucide-react";
 
 export default function Index() {
   useEffect(() => {
-    document.title = "Aggies Cleaning and Laundry | Spotless homes. Fresh laundry.";
+    document.title =
+      "Aggies Cleaning and Laundry | Spotless homes. Fresh laundry.";
     const meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", "Professional domestic cleaning, laundry and ironing services. Local, reliable, and friendly.");
+    if (meta)
+      meta.setAttribute(
+        "content",
+        "Professional domestic cleaning, laundry and ironing services. Local, reliable, and friendly.",
+      );
   }, []);
 
   const services = [
     {
-      icon: <Sparkles className="h-6 w-6 text-primary" />, 
+      icon: <Sparkles className="h-6 w-6 text-primary" />,
       title: "Domestic Cleaning",
       desc: "Regular or one-off cleans to keep your home sparkling.",
     },
     {
-      icon: <WashingMachine className="h-6 w-6 text-primary" />, 
+      icon: <WashingMachine className="h-6 w-6 text-primary" />,
       title: "Laundry Service",
       desc: "Wash, dry, and fold with care. Fast turnaround.",
     },
     {
-      icon: <Shirt className="h-6 w-6 text-primary" />, 
+      icon: <Shirt className="h-6 w-6 text-primary" />,
       title: "Ironing",
       desc: "Crisp, wrinkle-free clothes delivered to you.",
     },
     {
-      icon: <Home className="h-6 w-6 text-primary" />, 
+      icon: <Home className="h-6 w-6 text-primary" />,
       title: "Move-in/Out",
       desc: "Deep cleaning for a fresh start or a perfect handover.",
     },
@@ -57,19 +69,28 @@ export default function Index() {
               Trusted local cleaners
             </div>
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-              Spotless homes. <span className="text-primary">Fresh laundry</span>. Every time.
+              Spotless homes.{" "}
+              <span className="text-primary">Fresh laundry</span>. Every time.
             </h1>
             <div className="mt-4 max-w-xl text-black">
               <p>
-                Aggies Cleaning and Laundry provides reliable, professional cleaning, laundry and ironing services for busy households and local businesses.
+                Aggies Cleaning and Laundry provides reliable, professional
+                cleaning, laundry and ironing services for busy households and
+                local businesses.
               </p>
               <p className="mt-3">
-                Our dedicated team ensures your space is immaculate and refreshed. Experience the Aggies difference today!
+                Our dedicated team ensures your space is immaculate and
+                refreshed. Experience the Aggies difference today!
               </p>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg">
-                <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+                <a
+                  href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2"
+                >
                   Get a Free Quote
                   <ArrowRight className="h-4 w-4" />
                 </a>
@@ -118,20 +139,30 @@ export default function Index() {
       <section className="bg-slate-50 py-16 md:py-24">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Our Services</h2>
+            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+              Our Services
+            </h2>
             <p className="mt-3 text-muted-foreground">
               Tailored cleaning and laundry solutions to fit your life.
             </p>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s) => (
-              <div key={s.title} className="group rounded-xl border bg-white p-6 shadow-sm transition hover:shadow-md">
+              <div
+                key={s.title}
+                className="group rounded-xl border bg-white p-6 shadow-sm transition hover:shadow-md"
+              >
                 <div className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
                   {s.icon}
                 </div>
                 <h3 className="text-lg font-semibold">{s.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
-                <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center text-sm font-medium text-primary">
+                <a
+                  href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center text-sm font-medium text-primary"
+                >
                   Get a quote
                   <ArrowRight className="ml-1 h-4 w-4" />
                 </a>
@@ -169,15 +200,36 @@ export default function Index() {
       <section className="relative overflow-hidden bg-gradient-to-br from-primary to-secondary py-16 text-white md:py-20">
         <div className="container grid items-center gap-10 md:grid-cols-2">
           <div>
-            <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">Ready for a spotless home?</h3>
-            <p className="mt-3 text-white/90">Book a trusted Aggies professional today and enjoy more free time.</p>
+            <h3 className="text-3xl font-bold tracking-tight sm:text-4xl">
+              Ready for a spotless home?
+            </h3>
+            <p className="mt-3 text-white/90">
+              Book a trusted Aggies professional today and enjoy more free time.
+            </p>
           </div>
           <div className="flex items-center gap-3 md:justify-end">
-            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-              <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Book Now</a>
+            <Button
+              asChild
+              size="lg"
+              className="bg-white text-primary hover:bg-white/90"
+            >
+              <a
+                href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book Now
+              </a>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-white/70 text-white hover:bg-white/10">
-              <Link to="/services"><span style={{ color: "rgb(74, 74, 74)" }}>See Services</span></Link>
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="border-white/70 text-white hover:bg-white/10"
+            >
+              <Link to="/services">
+                <span style={{ color: "rgb(74, 74, 74)" }}>See Services</span>
+              </Link>
             </Button>
           </div>
         </div>

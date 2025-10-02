@@ -29,7 +29,9 @@ export default function Header() {
           />
           <div className="flex flex-col leading-tight">
             <span className="font-extrabold tracking-tight">Aggies</span>
-            <span className="text-xs text-muted-foreground -mt-1">Cleaning & Laundry</span>
+            <span className="text-xs text-muted-foreground -mt-1">
+              Cleaning & Laundry
+            </span>
           </div>
         </Link>
 
@@ -50,7 +52,13 @@ export default function Header() {
 
         <div className="hidden md:block">
           <Button asChild size="sm">
-            <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
+            <a
+              href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get a Free Quote
+            </a>
           </Button>
         </div>
 
@@ -80,7 +88,13 @@ export default function Header() {
               </NavLink>
             ))}
             <Button asChild size="sm" className="mt-2 w-full">
-              <a href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote" target="_blank" rel="noopener noreferrer">Get a Free Quote</a>
+              <a
+                href="https://wa.me/27645776120?text=Hi%20Aggies%2C%20I%27d%20like%20a%20cleaning%20quote"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get a Free Quote
+              </a>
             </Button>
           </div>
         </div>

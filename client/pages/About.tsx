@@ -55,7 +55,6 @@ export default function About() {
         </div>
       </section>
 
-
       {/* Team photo */}
       <section className="container py-8 md:py-12">
         <figure className="overflow-hidden rounded-2xl border bg-white shadow-sm">
@@ -68,7 +67,8 @@ export default function About() {
             height={900}
           />
           <figcaption className="p-6 text-center text-xl md:text-2xl font-bold text-black leading-snug">
-            Our dedicated team of professionals ready to provide excellent service.
+            Our dedicated team of professionals ready to provide excellent
+            service.
           </figcaption>
         </figure>
       </section>
@@ -105,11 +105,20 @@ export default function About() {
       <section className="bg-slate-50 py-12 md:py-16">
         <div className="container flex flex-col items-center gap-4 text-center md:flex-row md:justify-between md:text-left">
           <div>
-            <h3 className="text-2xl font-bold tracking-tight">Have questions?</h3>
-            <p className="mt-1 text-muted-foreground">Chat with us on WhatsApp and get instant help.</p>
+            <h3 className="text-2xl font-bold tracking-tight">
+              Have questions?
+            </h3>
+            <p className="mt-1 text-muted-foreground">
+              Chat with us on WhatsApp and get instant help.
+            </p>
           </div>
           <Button asChild size="lg">
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+            <a
+              href={WA_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2"
+            >
               Chat on WhatsApp
               <ArrowRight className="h-4 w-4" />
             </a>
@@ -120,7 +129,15 @@ export default function About() {
   );
 }
 
-function Testimonial({ quote, name, title }: { quote: string; name: string; title: string }) {
+function Testimonial({
+  quote,
+  name,
+  title,
+}: {
+  quote: string;
+  name: string;
+  title: string;
+}) {
   return (
     <figure className="rounded-2xl border bg-white p-6 shadow-sm">
       <div className="flex items-center gap-1 text-primary" aria-hidden>

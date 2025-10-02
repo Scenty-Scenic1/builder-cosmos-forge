@@ -41,25 +41,58 @@ export default function Cleaning() {
     <div className="bg-white">
       <section className="container py-12 md:py-16">
         <div className="mx-auto max-w-3xl text-center">
-          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">Cleaning Services</h1>
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Cleaning Services
+          </h1>
           <div className="mt-3 text-muted-foreground">
-            <p>Flexible, friendly, and thorough cleaning tailored to your needs.</p>
-            <p>Services Rates Begin From: <strong>R300</strong></p>
+            <p>
+              Flexible, friendly, and thorough cleaning tailored to your needs.
+            </p>
+            <p>
+              Services Rates Begin From: <strong>R300</strong>
+            </p>
           </div>
         </div>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {cards.map((c, i) => (
-            <article key={c.title} className="rounded-2xl border bg-white p-4 shadow-sm">
+            <article
+              key={c.title}
+              className="rounded-2xl border bg-white p-4 shadow-sm"
+            >
               <div className="overflow-hidden rounded-lg">
-                <img src={c.img} alt={c.title} className={`${i===0 ? 'h-[423px]' : i===1 ? 'h-[293px]' : i===2 ? 'h-[302px]' : 'h-[350px]'} w-full object-cover`} loading="lazy" width={1200} height={800} />
+                <img
+                  src={c.img}
+                  alt={c.title}
+                  className={`${i === 0 ? "h-[423px]" : i === 1 ? "h-[293px]" : i === 2 ? "h-[302px]" : "h-[350px]"} w-full object-cover`}
+                  loading="lazy"
+                  width={1200}
+                  height={800}
+                />
               </div>
-              <div className="mt-3 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary/10">{c.icon}</div>
-              <h3 className="mt-2 text-base font-semibold md:text-lg">{c.title}</h3>
+              <div className="mt-3 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary/10">
+                {c.icon}
+              </div>
+              <h3 className="mt-2 text-base font-semibold md:text-lg">
+                {c.title}
+              </h3>
               <p className="mt-2 text-sm text-muted-foreground">{c.desc}</p>
               <div className="mt-4 flex gap-2">
-                <Button asChild size="sm"><a href={WA_URL} target="_blank" rel="noopener noreferrer">Get a quote</a></Button>
-                <Button asChild variant="outline" size="sm"><a href={WA_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1">Book <ArrowRight className="h-4 w-4" /></a></Button>
+                <Button asChild size="sm">
+                  <a href={WA_URL} target="_blank" rel="noopener noreferrer">
+                    Get a quote
+                  </a>
+                </Button>
+                <Button asChild variant="outline" size="sm">
+                  <a
+                    href={WA_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1"
+                  >
+                    Book <ArrowRight className="h-4 w-4" />
+                  </a>
+                </Button>
               </div>
             </article>
           ))}

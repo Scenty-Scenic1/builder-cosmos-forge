@@ -8,25 +8,63 @@ export default function Footer() {
         <div>
           <h4 className="text-sm font-semibold text-black">Quick Links</h4>
           <ul className="mt-3 space-y-2 text-sm">
-            <li><Link className="text-black hover:text-primary" to="/">Home</Link></li>
-            <li><Link className="text-black hover:text-primary" to="/about">About</Link></li>
-            <li><Link className="text-black hover:text-primary" to="/services">Services</Link></li>
-            <li><Link className="text-black hover:text-primary" to="/contact">Contact</Link></li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/">
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/about">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/services">
+                Services
+              </Link>
+            </li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/contact">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
           <h4 className="text-sm font-semibold text-black">Contact</h4>
           <ul className="mt-3 space-y-2 text-sm text-black">
-            <li><a href="tel:+27645776120" className="text-black hover:text-primary">+27 64 577 6120</a></li>
-            <li><a href="mailto:agnesmataruse@yahoo.com" className="text-black hover:text-primary">agnesmataruse@yahoo.com</a></li>
+            <li>
+              <a
+                href="tel:+27645776120"
+                className="text-black hover:text-primary"
+              >
+                +27 64 577 6120
+              </a>
+            </li>
+            <li>
+              <a
+                href="mailto:agnesmataruse@yahoo.com"
+                className="text-black hover:text-primary"
+              >
+                agnesmataruse@yahoo.com
+              </a>
+            </li>
             <li>Mulbarton, Johannesburg South</li>
           </ul>
         </div>
         <div>
           <h4 className="text-sm font-semibold text-black">Legal</h4>
           <ul className="mt-3 space-y-2 text-sm">
-            <li><Link className="text-black hover:text-primary" to="/privacy">Privacy Policy</Link></li>
-            <li><Link className="text-black hover:text-primary" to="/terms">Terms &amp; Conditions</Link></li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/privacy">
+                Privacy Policy
+              </Link>
+            </li>
+            <li>
+              <Link className="text-black hover:text-primary" to="/terms">
+                Terms &amp; Conditions
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
@@ -59,7 +97,8 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t py-4 text-center text-xs text-black">
-        © {new Date().getFullYear()} Aggies Cleaning and Laundry. All rights reserved.
+        © {new Date().getFullYear()} Aggies Cleaning and Laundry. All rights
+        reserved.
       </div>
     </footer>
   );
