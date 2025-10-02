@@ -15,25 +15,25 @@ export default function Laundry() {
       title: "Wash & Fold",
       desc: "We wash, dry, and fold your laundry with care.",
       icon: <WashingMachine className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1581579188871-45ea61f2a0c8?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2F54cba65ed25b41ed9e617a46f147229d",
     },
     {
       title: "Ironing",
       desc: "Crisp, wrinkle-free garments ready to wear.",
       icon: <Shirt className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1595611661526-c0bd2c1c4368?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fbbb8e9441636471991188d31659f3696",
     },
     {
       title: "Pickup & Delivery",
       desc: "Door-to-door convenience on your schedule.",
       icon: <Truck className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1584345605863-c977a8f05412?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fc6b5cfbba14c400796fc4fc3b0d83dc5",
     },
     {
       title: "Delicates Care",
       desc: "Gentle handling and special care for delicate items.",
       icon: <Sparkles className="h-5 w-5 text-primary" />,
-      img: "https://images.unsplash.com/photo-1582001173015-9e120a0f2d24?q=80&w=1200&auto=format&fit=crop",
+      img: "https://cdn.builder.io/api/v1/image/assets%2Fc256a9fd735b4c8b998f3888060fca06%2Fb0882bd759394f85aeaa05ab6df9fd38?format=webp",
     },
   ];
 
@@ -46,10 +46,10 @@ export default function Laundry() {
         </div>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {cards.map((c) => (
+          {cards.map((c, i) => (
             <article key={c.title} className="rounded-2xl border bg-white p-4 shadow-sm">
               <div className="overflow-hidden rounded-lg">
-                <img src={c.img} alt={c.title} className="h-40 w-full object-cover md:h-48" loading="lazy" width={1200} height={800} />
+                <img src={c.img} alt={c.title} className={`${i < 2 ? "h-64 md:h-[500px]" : "h-56 md:h-[296px]"} w-full object-cover`} loading="lazy" width={1200} height={800} />
               </div>
               <div className="mt-3 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary/10">{c.icon}</div>
               <h3 className="mt-2 text-base font-semibold md:text-lg">{c.title}</h3>
